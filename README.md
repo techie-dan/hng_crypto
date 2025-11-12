@@ -2,7 +2,9 @@
 
 Crypto Tracker integrates a public crypto API to fetch live coin data and display it in real time through an intuitive UI layout. The app  displays a list of coins with their prices, a detailed screen for each coin and a chart showing price trends.
 
+<img width="200" height="413" alt="Screenshot 2025-11-12 at 16 55 45" src="https://github.com/user-attachments/assets/a754927a-46e4-4c1a-a54a-4ec8a7c777db" />
 
+<img width="200" height="413" alt="Screenshot 2025-11-12 at 16 56 41" src="https://github.com/user-attachments/assets/c9ea8c34-b5e4-49b0-92b1-99fcd3308228" />
 
 
 ## Demo Video Link
