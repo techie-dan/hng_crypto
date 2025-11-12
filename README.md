@@ -1,16 +1,37 @@
-# hng_crypto
+# Crypto Traker Mobile App
 
-A new Flutter project.
+Crypto Tracker integrates a public crypto API to fetch live coin data and display it in real time through an intuitive UI layout. The app  displays a list of coins with their prices, a detailed screen for each coin and a chart showing price trends.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Demo Video Link
+https://drive.google.com/file/d/1GR84k405kFkO9WIrKz2rETakkY6H2clz/view?usp=drive_link
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Apk download Link
+https://drive.google.com/file/d/1r5tkHCbG7FM3BIof0CxrUr9Z1Q7iArqe/view?usp=drive_link
+
+## Installation
+
+#### 1. Clone the repo
+```
+git clone https://github.com/techie-dan/hng_crypto.git
+cd hng_crypto.git
+```
+
+#### 2. Install dependencies
+
+Run the following command in the project root directory to install the necessary dependencies
+
+```bash
+flutter pub get
+```
+
+#### 3. Run the app
+
+Use the command below to run the app on an emulator or connected device.
+
+```bash
+flutter run
+```
+
